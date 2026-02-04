@@ -25,4 +25,17 @@ export const projects = [
     iconKeys: ["react", "js", "css", "tailwind", "netlify"],
     techLabel: "QuickEats",
   },
+  {
+    title: "Signal Stack",
+    webUrl: "https://social.coreyburns.dev",
+    gitUrl: "https://github.com/burnsco/social-clone-type-graphql",
+    description: [
+      "A dashboard-style product shell that visualizes activity, statuses, and key metrics with crisp UI states.",
+      "Componentized layouts with reusable cards, tables, and filters optimized for quick scanning.",
+      "Responsive grids and polished interaction details keep the experience focused and fast.",
+    ],
+    image: "p1.webp",
+    iconKeys: ["react", "ts", "tailwind", "nodejs", "postgres"],
+    techLabel: "Analytics",
+  },
 ];

@@ -33,20 +33,36 @@ const projectImages = {
   <div class='mx-auto max-w-5xl px-6 pb-24 space-y-16'>
     {
       projects.map((project) => (
-        <article class='space-y-6'>
-          <div class='glass rounded-2xl overflow-hidden hover:-translate-y-1 transition-transform'>
-            <Picture
-              src={projectImages[project.image]}
-              alt={`${project.title} preview`}
-              formats={['avif', 'webp']}
-              loading='lazy'
-              widths={[480, 640, 960]}
-              sizes='(max-width: 1024px) 100vw, 640px'
-              quality={60}
-              class='block w-full'
-              imgClass='h-[208px] w-full object-cover'
+        <article class='glass rounded-2xl overflow-hidden hover:-translate-y-1 transition-transform 2xl:grid 2xl:grid-cols-[minmax(0,420px)_minmax(0,1fr)] 2xl:items-center'>
+          <Picture
+            src={projectImages[project.image]}
+            alt={`${project.title} preview`}
+            formats={['avif', 'webp']}
+            loading='lazy'
+            widths={[360, 480, 560, 720]}
+            sizes='(max-width: 1024px) 100vw, (max-width: 1536px) 480px, 420px'
+            quality={60}
+            class='block w-full aspect-square'
+            imgClass='h-full w-full object-cover'
+          />
+          <div class='px-5 py-5 sm:px-6 sm:py-6 space-y-4 text-left 2xl:flex 2xl:flex-col 2xl:justify-center'>
+            <NameFlair
+              firstName=''
+              lastName={project.title}
+              defaultStyle={6}
+              defaultVibe='mono'
+              showControls={false}
+              showUnderline={false}
+              as='h3'
+              headingClass='font-heading text-2xl sm:text-3xl font-black text-slate-800 text-center 2xl:text-left w-full'
+              rootClass='w-full justify-center 2xl:justify-start'
             />
-            <div class='px-4 py-3 sm:py-4 flex flex-wrap items-center justify-center gap-2'>
+            <div class='space-y-2 text-sm sm:text-base text-slate-600'>
+              {project.description.map(p => (
+                <p>{p}</p>
+              ))}
+            </div>
+            <div class='flex flex-wrap items-center justify-center gap-2 2xl:justify-start'>
               {project.iconKeys.map(key => (
                 <Image
                   src={techIcons[key]}
@@ -58,25 +74,7 @@ const projectImages = {
                 />
               ))}
             </div>
-          </div>
-          <div class='mx-auto max-w-2xl space-y-4 text-left'>
-            <NameFlair
-              firstName=''
-              lastName={project.title}
-              defaultStyle={6}
-              defaultVibe='mono'
-              showControls={false}
-              showUnderline={false}
-              as='h3'
-              headingClass='font-heading text-2xl sm:text-3xl font-black text-slate-800 text-center w-full'
-              rootClass='w-full justify-center lg:justify-center'
-            />
-            <div class='space-y-3 text-sm sm:text-base text-slate-600'>
-              {project.description.map(p => (
-                <p>{p}</p>
-              ))}
-            </div>
-            <div class='flex flex-wrap items-center justify-center gap-3'>
+            <div class='flex flex-wrap items-center justify-center gap-3 2xl:justify-start'>
               <a
                 class='inline-flex items-center justify-center rounded-full bg-white/70 px-4 py-2 text-sm font-extrabold text-slate-800 shadow hover:-translate-y-0.5 transition-transform border border-white/70'
                 href={project.gitUrl}
