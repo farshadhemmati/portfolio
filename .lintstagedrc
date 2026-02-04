@@ -1,5 +1,5 @@
 {
-  "**/*.{ts,tsx,js,jsx,json,md,yml,cjs,mjs}": [
+  "**/*.{ts,tsx,js,jsx,json,cjs,mjs}": [
     "biome check --write"
   ]
 }
