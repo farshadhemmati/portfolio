@@ -27,7 +27,9 @@
       "*.js",
       "*.cjs",
       "*.mjs",
-      "*.json"
+      "*.json",
+      "*.d.ts",
+      "src/types/**/*"
     ]
   }
 }
