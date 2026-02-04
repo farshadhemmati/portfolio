@@ -1,3 +1,5 @@
+import { type TechIconKey } from "./tech-icons";
+
 export const developerInfo = {
   excerpt: [
     {
@@ -12,7 +14,7 @@ export const developerInfo = {
   ],
 };
 
-export const mySkills = [
+export const mySkills: Array<{ title: string; iconKeys: TechIconKey[] }> = [
   {
     title: "Frontend",
     iconKeys: [
