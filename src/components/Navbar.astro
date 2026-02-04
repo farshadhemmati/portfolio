@@ -9,7 +9,7 @@ import { socials } from '../data/socials';
   <nav class='mx-auto flex h-12 items-center px-4 sm:px-8 max-w-7xl'>
     <a
       href='#home'
-      class='text-[11px] sm:text-sm font-extrabold tracking-wide text-slate-800'
+      class='fluid-ui font-extrabold tracking-wide text-slate-800'
     >
       Corey Burns
     </a>
@@ -21,7 +21,7 @@ import { socials } from '../data/socials';
         ></span>
       </div>
       <ul
-        class='hidden sm:flex items-center gap-6 text-[10px] sm:text-xs font-bold tracking-[0.25em] uppercase text-slate-600'
+        class='hidden sm:flex items-center gap-6 fluid-caption font-bold tracking-[0.25em] uppercase text-slate-600'
       >
         {
           sections.map(sec => (
@@ -45,7 +45,7 @@ import { socials } from '../data/socials';
           Links
         </summary>
         <div class='absolute right-0 mt-2 w-40 rounded-2xl glass p-3'>
-          <ul class='space-y-2 text-xs font-bold text-slate-700'>
+          <ul class='space-y-2 fluid-caption font-bold text-slate-700'>
             {
               socials.map(item => (
                 <li>
@@ -111,7 +111,7 @@ import { socials } from '../data/socials';
         Menu
       </summary>
       <div class='absolute right-0 mt-2 w-56 rounded-2xl glass p-4'>
-        <ul class='space-y-3 text-xs font-extrabold uppercase tracking-[0.2em] text-slate-700'>
+        <ul class='space-y-3 fluid-caption font-extrabold uppercase tracking-[0.2em] text-slate-700'>
           {
             sections.map(sec => (
               <li>
@@ -131,7 +131,7 @@ import { socials } from '../data/socials';
           <div class='text-[10px] uppercase tracking-[0.3em] text-slate-400 font-extrabold'>
             Links
           </div>
-          <ul class='mt-2 space-y-2 text-xs font-bold text-slate-700'>
+          <ul class='mt-2 space-y-2 fluid-caption font-bold text-slate-700'>
             {
               socials.map(item => (
                 <li>
