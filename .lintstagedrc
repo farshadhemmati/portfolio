@@ -1,0 +1,5 @@
+{
+  "**/*.{ts,tsx,js,jsx,json,md,yml,cjs,mjs}": [
+    "biome check --write"
+  ]
+}

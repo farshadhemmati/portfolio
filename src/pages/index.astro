@@ -1,69 +1,35 @@
 ---
-// Backup of index.astro before hero redesign
-import Layout from '@layouts/main.astro';
-import photo from '../assets/photo.jpg';
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Navbar from "../components/Navbar.astro";
+import Hero from "../components/Hero.astro";
+import Skills from "../components/Skills.astro";
+import Projects from "../components/Projects.astro";
+import MiniApps from "../components/MiniApps.astro";
+import About from "../components/About.astro";
+import Contact from "../components/Contact.astro";
+import Footer from "../components/Footer.astro";
 ---
-
-<Layout
-  title="Corey Burns - Portfolio"
-  description="Welcome to my portfolio. Full-stack developer crafting beautiful, performant web experiences."
->
-  <!-- Hero Section -->
-  <section
-    class="relative flex min-h-screen items-center"
-    style="background-color: rgb(var(--color-bg-primary)); color: rgb(var(--color-text-primary));"
+<BaseLayout>
+  <Navbar />
+  <main class="pt-12">
+    <Hero />
+    <div class="h-14 sm:h-16 bg-gradient-to-b from-transparent via-white/50 to-transparent"></div>
+    <Skills />
+    <div class="h-14 sm:h-16 bg-gradient-to-b from-transparent via-white/50 to-transparent"></div>
+    <Projects />
+    <div class="h-14 sm:h-16 bg-gradient-to-b from-transparent via-white/50 to-transparent"></div>
+    <MiniApps />
+    <div class="h-14 sm:h-16 bg-gradient-to-b from-transparent via-white/50 to-transparent"></div>
+    <About />
+    <div class="h-14 sm:h-16 bg-gradient-to-b from-transparent via-white/50 to-transparent"></div>
+    <Contact />
+  </main>
+  <a
+    href="#home"
+    class="fixed bottom-6 right-6 z-40 grid h-11 w-11 place-items-center rounded-full bg-white/85 text-slate-800 shadow-soft border border-white/70 hover:-translate-y-0.5 transition-transform"
+    aria-label="Back to top"
   >
-    <div class="container mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="grid grid-cols-1 items-center gap-12 lg:grid-cols-2">
-        <!-- Text Content -->
-        <div class="text-center lg:text-left">
-          <h1
-            class="mb-6 text-4xl font-bold sm:text-5xl lg:text-6xl"
-            style="color: rgb(var(--color-text-primary));"
-          >
-            Hi, I'm <span style="color: rgb(var(--color-accent));">Corey Burns</span>
-          </h1>
-          <p class="mb-8 text-xl sm:text-2xl" style="color: rgb(var(--color-text-secondary));">
-            Full-Stack Developer Crafting Digital Experiences
-          </p>
-          <p class="mb-8 max-w-2xl text-lg" style="color: rgb(var(--color-text-muted));">
-            I transform ideas into beautiful, performant web applications. From responsive designs
-            to robust backends, I love building solutions that make a difference.
-          </p>
-          <div class="flex flex-col justify-center gap-4 sm:flex-row lg:justify-start">
-            <a
-              href="/projects"
-              class="btn-accent rounded-lg px-8 py-3 font-semibold transition-colors"
-            >
-              View My Work
-            </a>
-            <a
-              href="/contact"
-              class="btn-outline-accent rounded-lg border-2 px-8 py-3 font-semibold transition-colors"
-            >
-              Get In Touch
-            </a>
-          </div>
-        </div>
-
-        <!-- Image -->
-        <div class="flex justify-center lg:justify-end">
-          <div class="relative">
-            <div
-              class="absolute -inset-4 rounded-full bg-linear-to-r from-blue-400 to-purple-500 opacity-30 blur-lg"
-            >
-            </div>
-            <img
-              src={photo.src}
-              alt="Corey Burns - Full-Stack Developer"
-              class="relative h-80 w-80 rounded-full border-4 object-cover shadow-2xl lg:h-96 lg:w-96"
-              style="border-color: rgb(var(--color-bg-secondary));"
-            />
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Scroll indicator removed per user request -->
-  </section>
-</Layout>
+    ↑
+  </a>
+  <Footer />
+</BaseLayout>
