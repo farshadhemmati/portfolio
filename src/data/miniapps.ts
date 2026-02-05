@@ -104,4 +104,11 @@ export const miniapps = [
     excerpt: "Checklist for quick trips and weekend packs.",
     image: "/images/luggage.webp",
   },
+  {
+    title: "OptiPic",
+    webUrl: "https://pictools.coreyburns.ca/",
+    gitUrl: "https://github.com/burnsco/pictools",
+    excerpt: "Compress and convert images to multiple formats instantly.",
+    image: "/images/camera.webp",
+  },
 ];

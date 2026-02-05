@@ -22,14 +22,14 @@
       "lib/**/*",
       "theme/**/*",
       "fonts/**/*",
+      "src/**/*",
       "*.ts",
       "*.tsx",
       "*.js",
       "*.cjs",
       "*.mjs",
       "*.json",
-      "*.d.ts",
-      "src/types/**/*"
+      "*.d.ts"
     ]
   }
 }
