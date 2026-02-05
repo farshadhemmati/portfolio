@@ -6,6 +6,7 @@ import diceImage from '../assets/images/dice.webp';
 import lotteryImage from '../assets/images/lottery.webp';
 import luggageImage from '../assets/images/luggage.webp';
 import monstersImage from '../assets/images/monsters.webp';
+import optipicImage from '../assets/images/optipic.webp';
 import pizzaImage from '../assets/images/pizza.webp';
 import { miniapps } from '../data/miniapps';
 
@@ -13,6 +14,7 @@ const imageMap = {
   '/images/dice.webp': diceImage,
   '/images/lottery.webp': lotteryImage,
   '/images/luggage.webp': luggageImage,
+  '/images/optipic.webp': optipicImage,
   '/images/pizza.webp': pizzaImage,
   '/images/monsters.webp': monstersImage,
   '/images/coins.webp': coinsImage,
@@ -47,7 +49,7 @@ const imageMap = {
     </div>
   </div>
   <div class='mx-auto max-w-7xl px-6 pb-24'>
-    <div class='grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 2xl:grid-cols-5'>
+    <div class='grid gap-4 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 2xl:grid-cols-6'>
       {
         miniapps.map(app => (
           <article class='overflow-hidden rounded-2xl glass hover:-translate-y-1 transition-transform flex flex-col'>
